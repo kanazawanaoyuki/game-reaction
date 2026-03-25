@@ -1,2 +1,27 @@
-# game-reaction
-Reaction time game built with Next.js, React and TypeScript
+# 反射神経ゲーム（Next.js + React + TypeScript）
+
+学習用・ポートフォリオ用として作成した、シンプルな反射神経ゲームです。
+
+## 機能
+
+- 待機画面（準備してください）
+- 2〜5秒のランダム待機後に「クリック！」表示
+- クリック後に反応時間（ms）を表示
+- フライング（早すぎるクリック）判定
+- リセットで再スタート
+
+## セットアップ
+
+```bash
+npm install
+npm run dev
+```
+
+ブラウザで `http://localhost:3000` を開いてください。
+
+## 学習ポイント
+
+- React の `useState` でゲーム状態を管理
+- `setTimeout` でランダム待機時間を実装
+- `performance.now()` で反応時間をミリ秒単位で計測
+- `useRef` を使って「再レンダリング不要な値」（開始時刻やタイマーID）を保持
